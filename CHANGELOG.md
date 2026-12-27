@@ -1,5 +1,11 @@
 # Changelog
 
+## v0.2.2 - 2026-12-27
+
+### Security
+
+- Built with Go 1.27.5, which includes security fixes to the `encoding/json`, `encoding/json/v2`, `mime`, `mime/multipart`, and `net/http` packages.
+
 ## v0.2.1 - 2026-11-29
 
 ### Security
